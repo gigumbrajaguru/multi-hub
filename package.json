@@ -32,7 +32,7 @@
     "save-dev": "^0.0.1-security",
     "sweetalert2": "^11.26.24",
     "tslib": "^2.3.0",
-    "terser": ">=5.51.3",
+    "terser": ">=5.51.4",
     "zone.js": "~0.16.0"
   },
   "devDependencies": {
@@ -46,7 +46,7 @@
     "karma-chrome-launcher": "~3.1.0",
     "karma-coverage": "~2.1.0",
     "karma-jasmine": "~4.0.0",
-    "terser": ">=5.51.3",
+    "terser": ">=5.51.4",
     "karma-jasmine-html-reporter": "~1.7.0",
     "typescript": "~5.9.3"
   },
